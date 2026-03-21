@@ -1,2 +1,3 @@
-# pro-chat-app-ldur
-Automated issue comment bot repository
+# Pro Chat App Ldur
+
+Automated issue comment bot repository.
